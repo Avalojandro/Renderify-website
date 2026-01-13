@@ -2,6 +2,7 @@ import { useCallback } from "react";
 import "./App.css";
 // @ts-ignore
 import confetti from "canvas-confetti";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const handleClick = useCallback(() => {
@@ -14,6 +15,7 @@ function App() {
 
   return (
     <>
+      <Analytics />
       <div className="pb-12 w-full pattern z-0 bg-[#eeeaff] px-12">
         <div className="z-50">
           <div className="text-center pt-12 lg:pt-24">
